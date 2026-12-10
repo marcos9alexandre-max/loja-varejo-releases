@@ -1,0 +1,7 @@
+{
+ "version": "1.2.0",
+ "setup_url": "https://raw.githubusercontent.com/marcos9alexandre-max/loja-varejo-releases/main/versoes/LojaVarejo-Setup-1.2.0.exe",
+ "sha256": "af99d2b9d65c5a066269cb0c784426c9b4c41e80eba8777373b6d483becb556a",
+ "notes": "Novidades: atualização automática pela internet, crediário (clientes, parcelas e recebimentos), backup no pen drive e correção na entrada de mercadoria.",
+ "published": "2026-12-10"
+}
